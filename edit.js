@@ -2,6 +2,9 @@
    Connexion par jeton d'accès personnel GitHub (fine-grained, Contenus : lecture/écriture).
    Le jeton reste dans la session du navigateur ; sans jeton valide, aucune modification possible.
    Deux enregistrements : 💾 copie locale téléchargée, ☁️ publication directe sur le site (commit). */
+/* [DESACTIVE] Bouton de modification temporairement retiré à la demande du propriétaire du site.
+   Pour réactiver : supprimer la ligne "return;" ci-dessous. */
+return;
 (function () {
   var DOC_PAGES = ['labo4.html', 'terminologie.html', 'coran.html', 'coran-complet.html'];
   var isLecon = /\/lecons\//.test(location.pathname);

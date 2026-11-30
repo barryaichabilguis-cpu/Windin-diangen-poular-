@@ -57,7 +57,13 @@ jeton GitHub (vérifiée en ligne) ; sans jeton valide, aucune modification n'es
 Le bouton **☁️ Publier sur le site (admin)** enregistre directement la modification
 (commit sur `main`, en ligne en ~1 minute).
 
-## Administration (`admin.html`)
+## Modification (désactivée temporairement)
+
+Le bouton « Modifier » et la page d'administration sont **désactivés** à la demande du
+propriétaire du site (`edit.js` neutralisé ; `admin.html` conservé mais sans lien visible).
+Réactivation en une commande dès que la solution de connexion sera trouvée.
+
+## Administration (`admin.html`) (désactivée)
 
 Page **🔐 Administration** (lien en pied de l'accueil) : connexion avec un **jeton d'accès
 personnel GitHub** (fine-grained, permission *Contenus : lecture et écriture* sur ce dépôt).
