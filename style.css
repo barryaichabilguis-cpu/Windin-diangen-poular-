@@ -1,8 +1,10 @@
 /* Site de formation à distance — pular en écriture arabe (ajami harmonisé) */
-/* Conçu pour être très léger : aucune police externe, aucune image. */
+/* Police Scheherazade New hébergée localement (licence OFL, voir fonts/ScheherazadeNew-OFL.txt) — aucun CDN externe. */
 *{margin:0;padding:0;box-sizing:border-box}
+@font-face{font-family:"Scheherazade New";src:url("fonts/ScheherazadeNew-Regular.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Scheherazade New";src:url("fonts/ScheherazadeNew-Bold.woff2") format("woff2");font-weight:700;font-style:normal;font-display:swap}
 html{font-size:17px}
-body{font-family:"Noto Naskh Arabic","Amiri","Scheherazade New",Tahoma,serif;background:#fdfcf8;color:#1d2733;line-height:1.9;direction:rtl}
+body{font-family:"Scheherazade New","Noto Naskh Arabic","Amiri",Tahoma,serif;background:#fdfcf8;color:#1d2733;line-height:1.9;direction:rtl}
 header{background:#0d5c46;color:#fff;padding:1rem 1.2rem;text-align:center}
 header h1{font-size:1.35rem;font-weight:700}
 header p{font-size:.85rem;opacity:.9}
@@ -22,7 +24,7 @@ th{background:#e7f1ec;color:#0d5c46}
 .btn.secondary{background:#fff;color:#0d5c46;border:1px solid #0d5c46}
 .btn:hover{opacity:.9}
 .small{font-size:.8rem;color:#5a6b63}
-.fr{font-size:.85rem;color:#5a6b63;direction:ltr;text-align:left}
+.fr{font-size:.85rem;color:#5a6b63;direction:ltr;text-align:left;font-family:Tahoma,Arial,"Segoe UI",sans-serif}
 .ok{color:#0d5c46;font-weight:700}
 footer{background:#0a4a38;color:#cfe5dc;text-align:center;padding:1rem;font-size:.8rem;margin-top:2rem}
 .arabic{font-size:1.15em;direction:rtl;unicode-bidi:embed;display:inline-block;margin:0 .2em}

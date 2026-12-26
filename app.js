@@ -8,7 +8,7 @@
   }
   btn.addEventListener('click', function () {
     if (!('caches' in window)) { state.textContent = 'Non pris en charge par ce navigateur.'; return; }
-    caches.open('jangirde-v13').then(function (c) {
+    caches.open('jangirde-v14').then(function (c) {
       return c.addAll([
         './',
         'index.html',
@@ -17,6 +17,8 @@
         'clavier.html',
         'coran.html',
         'labo4.html',
+        'fonts/ScheherazadeNew-Regular.woff2',
+        'fonts/ScheherazadeNew-Bold.woff2',
         'terminologie.html',
         'edit.js',
         'lecons/lecon-01.html',
